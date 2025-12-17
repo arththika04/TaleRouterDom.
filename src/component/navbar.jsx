@@ -1,57 +1,64 @@
+import "../assets/css/animate.css";
+import "../assets/css/fontawesome.css";
+import "../assets/css/flex-slider.css";
+import "../assets/css/owl.css";
+import "../assets/css/templatemo-tale-seo-agency.css";
+
+import logo from "../assets/images/logo.png";
+
 function Navbar() {
   return (
     <>
-      <div className="pre-header" id="top">
+      {/* TOP HEADER */}
+      <div className="pre-header">
         <div className="container">
           <div className="row">
-            <div className="col-lg-8 col-sm-9">
-              <div className="left-info">
-                <ul>
-                  <li>
-                    <a href="#">
-                      <i className="fa fa-phone" /> +1000 1234 5678
-                    </a>
-                  </li>
-                </ul>
-              </div>
+            <div className="col-lg-8 col-sm-8">
+              <ul className="info">
+                <li>
+                  <a href="#"><i className="fa fa-phone"></i> +000 1234 5678</a>
+                </li>
+                <li>
+                  <a href="#"><i className="fa fa-envelope"></i> infocompany@email.com</a>
+                </li>
+                <li>
+                  <a href="#"><i className="fa fa-map-marker"></i> St. London 54th Bull</a>
+                </li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
 
+      {/* MAIN HEADER */}
       <header className="header-area header-sticky">
         <div className="container">
           <div className="row">
             <div className="col-12">
               <nav className="main-nav">
+                {/* LOGO */}
                 <a href="/" className="logo">
-                  <img
-                    src="assets/images/logo.png"
-                    alt="logo"
-                    style={{ maxWidth: "112px" }}
-                  />
+                  <img src={logo} alt="Tale SEO" style={{ maxWidth: "112px" }} />
                 </a>
-                <ul class="nav">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="faq.html">FAQs</a></li>
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul> 
-                 
-                    <a class='menu-trigger'>
-                        <span>Menu</span>
-                    </a>
-                 
-                </nav>
+
+                {/* MENU */}
+                <ul className="nav">
+                  <li><a href="/">Home</a></li>
+                  <li><a href="/">FAQs</a></li>
+                  <li><a href="/" className="active">About Us</a></li>
+                  <li><a href="/">Contact</a></li>
+                </ul>
+
+                <a className="menu-trigger">
+                  <span>Menu</span>
+                </a>
+              </nav>
             </div>
+          </div>
         </div>
-    </div>
-  </header>
+      </header>
     </>
   );
 }
 
 export default Navbar;
-
-                  
-                   
